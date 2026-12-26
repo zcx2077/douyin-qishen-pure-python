@@ -41,11 +41,13 @@
 - [GeeTest 纯协议与识别](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - [抖音滑块 App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok 滑块 App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
+- [航空航司爬虫](https://github.com/zcx2077/airline-flight-data-crawler)
 - [回到主页](https://github.com/zcx2077/zcx2077)
 
 ## 技术交流
 
 - QQ：**262076739**（备注 GitHub）
+- Telegram：[bibilabu4399](https://t.me/bibilabu4399)
 - 可以聊：七神各头的作用与取舍、gorgon 8404、helios / medusa wire 对齐、版本升级差异
 - 不公开：核心实现代码、密钥、常量、可直接复用的成品
 
@@ -96,11 +98,13 @@
 - [GeeTest pure protocol & recognition](https://github.com/zcx2077/geetest-captcha-pure-protocol)
 - [Douyin slider App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok slider App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
+- [Airline flight data crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 - [Back to profile](https://github.com/zcx2077/zcx2077)
 
 ### Technical exchange
 
 - QQ: **262076739** (just mention GitHub)
+- Telegram: [bibilabu4399](https://t.me/bibilabu4399)
 - Happy to discuss: Qishen header roles and selection, gorgon 8404, helios / medusa wire alignment, version upgrade differences
 - Not shared: core implementation code, keys, constants, or ready-to-use end products
 
